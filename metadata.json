@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Tienda Doña Su",
+  "description": "Exclusive perfume store with AI-powered inventory management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
